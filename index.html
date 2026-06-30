@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover freshly baked artisan pizza, our story, menu, gallery, and location at Pizza Restaurant.">
+  <meta name="theme-color" content="#000000">
+  <title>Pizza Restaurant | Fresh Artisan Pizza</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Pizza Restaurant home">
+        <svg class="brand-mark" aria-hidden="true" viewBox="0 0 48 48">
+          <path d="M7 9.5 40.5 24 9 42Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M7 9.5c8.5 6 23.5 11.5 33.5 14.5" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="18" cy="23" r="3" fill="currentColor"/><circle cx="26" cy="29" r="2.5" fill="currentColor"/>
+        </svg>
+        <span>Pizza Restaurant</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-navigation" class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#carousel">Carousel</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#find-us">Find us</a></li>
+        </ul>
+      </nav>
+
+      <div class="social-links" role="group" aria-label="Social media links">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Pizza Restaurant on Instagram">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="filled" cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Pizza Restaurant on Facebook">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path class="filled" d="M14.2 8.2V6.7c0-.7.5-.9 1-.9h2.5V2.1L14.3 2c-3.4 0-5.1 2-5.1 5.3v.9H6v4.2h3.2V22h4.6v-9.6h3.4l.6-4.2h-3.6Z"/></svg>
+        </a>
+        <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer" aria-label="Contact Pizza Restaurant on WhatsApp">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3 20.4l1.3-4.7a8.5 8.5 0 1 1 16.2-4Z"/><path d="M8.3 7.7c.2-.5.5-.5.8-.5h.5c.2 0 .4.1.5.5l.7 1.8c.1.3 0 .5-.2.7l-.5.6c-.2.2-.2.4 0 .7.5.9 1.3 1.7 2.2 2.2.3.2.5.2.7 0l.8-1c.2-.2.4-.3.7-.2l1.8.9c.3.2.5.3.5.5 0 .3-.2 1.4-.8 1.9-.6.6-1.4.8-2.3.6-1.1-.2-2.8-.9-4.5-2.4-1.4-1.3-2.4-2.8-2.7-3.8-.3-1-.1-1.8.3-2.3.3-.3.7-.5 1-.5"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 id="hero-title">Craving for a<br>cheesy pizza?</h1>
+        <div class="accent-line hero-line" aria-hidden="true"></div>
+        <p>Hand-stretched dough, slow-simmered sauce, and bubbling mozzarella—baked hot and served with the generous spirit of an Italian kitchen.</p>
+        <a class="cta" href="#menu">Explore our menu</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <h2 id="about-title">About Us</h2>
+        <div class="accent-line" aria-hidden="true"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <div class="copy-accent" aria-hidden="true"></div>
+          <p>Pizza Restaurant began with one simple belief: the best meals are made slowly and shared freely. Every morning, our chefs prepare the dough by hand and give it time to develop its signature airy crust.</p>
+          <p>We pair traditional techniques with fresh local produce, rich tomato sauce, and carefully selected cheese. The result is honest, comforting food made for long conversations around the table.</p>
+        </div>
+        <img src="assets/about-dough.jpg" alt="Fresh artisan pizza resting beside a glowing wood-fired oven" loading="lazy" width="900" height="600">
+      </div>
+    </section>
+
+    <section id="menu" class="section menu-section" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <h2 id="menu-title">Menu</h2>
+        <div class="accent-line" aria-hidden="true"></div>
+      </div>
+      <p class="section-intro">Explore a delicious range of pizzas baked from fresh dough and market vegetables. Every plate balances crisp textures, vibrant flavours, and the warmth of food made to order.</p>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <img src="assets/pizza-margherita.jpg" alt="Pizza topped with roasted chicken, pineapple, onion, and herbs" loading="lazy" width="500" height="340">
+          <div><h3>Fire-Roasted Chicken</h3><p>Roasted chicken, pineapple, red onion, herbs, mozzarella, and smoky sauce.</p></div>
+        </article>
+        <article class="menu-item">
+          <img src="assets/pizza-pepperoni.jpg" alt="Tomato and cheese pizza served with fresh basil" loading="lazy" width="500" height="340">
+          <div><h3>Tomato &amp; Herb</h3><p>Roasted tomato, mozzarella, fresh basil, cracked pepper, and herb oil.</p></div>
+        </article>
+        <article class="menu-item">
+          <img src="assets/pizza-rustic.jpg" alt="Pizza topped with spinach and soft white cheese" loading="lazy" width="500" height="340">
+          <div><h3>Spinach Ricotta</h3><p>Baby spinach, creamy ricotta, tomato sauce, garlic, and mozzarella.</p></div>
+        </article>
+        <article class="menu-item">
+          <img src="assets/pizza-oven.jpg" alt="Diners sharing slices from a golden cheese pizza" loading="lazy" width="500" height="340">
+          <div><h3>House Special</h3><p>Seasonal vegetables, roasted garlic, house sauce, and bubbling mozzarella.</p></div>
+        </article>
+        <article class="menu-item">
+          <img src="assets/salad.jpg" alt="Fresh colourful salad with greens and vegetables" loading="lazy" width="500" height="340">
+          <div><h3>Harvest Salad</h3><p>Crisp greens, tomato, avocado, chickpeas, sweet potato, and lemon dressing.</p></div>
+        </article>
+        <article class="menu-item">
+          <img src="assets/shake.jpg" alt="Three chilled citrus mocktails served in stemmed glasses" loading="lazy" width="500" height="340">
+          <div><h3>Citrus Coolers</h3><p>Fresh lime, seasonal fruit, sparkling water, and house-made syrups.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="carousel" class="section showcase" aria-labelledby="carousel-title">
+      <div class="section-heading">
+        <h2 id="carousel-title">Carousel</h2>
+        <div class="accent-line" aria-hidden="true"></div>
+      </div>
+      <div id="pizzaCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="false" role="region" aria-roledescription="carousel" aria-label="Featured restaurant dishes">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Show fire-roasted chicken pizza"></button>
+          <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="1" aria-label="Show tomato and herb pizza"></button>
+          <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="2" aria-label="Show spinach ricotta pizza"></button>
+          <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="3" aria-label="Show fresh salad"></button>
+          <button type="button" data-bs-target="#pizzaCarousel" data-bs-slide-to="4" aria-label="Show citrus coolers"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active"><img src="assets/pizza-margherita.jpg" class="d-block w-100" alt="Fire-roasted chicken and pineapple pizza"></div>
+          <div class="carousel-item"><img src="assets/pizza-pepperoni.jpg" class="d-block w-100" alt="Tomato and cheese pizza with fresh basil nearby"></div>
+          <div class="carousel-item"><img src="assets/pizza-rustic.jpg" class="d-block w-100" alt="Spinach and ricotta pizza in a dark pan"></div>
+          <div class="carousel-item"><img src="assets/salad.jpg" class="d-block w-100" alt="Colourful harvest salad with avocado and chickpeas"></div>
+          <div class="carousel-item"><img src="assets/shake.jpg" class="d-block w-100" alt="Three citrus mocktails garnished with lime"></div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#pizzaCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous dish</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#pizzaCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next dish</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section" aria-labelledby="gallery-title">
+      <div class="section-heading">
+        <h2 id="gallery-title">Gallery</h2>
+        <div class="accent-line" aria-hidden="true"></div>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-main"><img src="assets/pizza-margherita.jpg" alt="Fire-roasted chicken pizza on a dark wooden table" loading="lazy"><figcaption class="visually-hidden">Our signature chicken pizza</figcaption></figure>
+        <figure><img src="assets/pizza-pepperoni.jpg" alt="Tomato and cheese pizza ready to serve" loading="lazy"><figcaption class="visually-hidden">Tomato and herb pizza</figcaption></figure>
+        <figure class="gallery-tall"><img src="assets/pizza-rustic.jpg" alt="Spinach and ricotta pizza in a serving pan" loading="lazy"><figcaption class="visually-hidden">Spinach and ricotta pizza</figcaption></figure>
+        <figure><img src="assets/salad.jpg" alt="A colourful bowl of salad with avocado and chickpeas" loading="lazy"><figcaption class="visually-hidden">Fresh harvest salad</figcaption></figure>
+        <figure><img src="assets/pizza-oven.jpg" alt="Two diners sharing slices of cheese pizza" loading="lazy"><figcaption class="visually-hidden">Sharing our house pizza</figcaption></figure>
+        <figure><img src="assets/shake.jpg" alt="Three chilled citrus mocktails" loading="lazy"><figcaption class="visually-hidden">Citrus coolers</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="find-us" class="section find-section" aria-labelledby="find-title">
+      <div class="section-heading">
+        <h2 id="find-title">Find Us</h2>
+        <div class="accent-line" aria-hidden="true"></div>
+      </div>
+      <div class="find-grid">
+        <div class="contact-copy">
+          <p>Come visit us for a relaxed meal, a quick slice, or a celebration with friends. We are open every day and would love to welcome you.</p>
+          <address>
+            <div class="contact-row">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Connaught Place, New Delhi, Delhi 110001</span>
+            </div>
+            <div class="contact-row">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7.5 3 5 5c-.7.7.2 4.3 3.9 8s7.3 4.6 8 3.9l2-2.5-4-3-1.8 1.8c-1.4-.5-3.8-2.9-4.3-4.3l1.8-1.8-3.1-4Z"/></svg>
+              <span><a href="tel:+911234567890">+91 12345 67890</a><br><a href="tel:+919876543210">+91 98765 43210</a></span>
+            </div>
+          </address>
+        </div>
+        <iframe title="Map showing Pizza Restaurant near Connaught Place, New Delhi" src="https://www.google.com/maps?q=Connaught+Place,+New+Delhi&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="#home" aria-label="Back to the top">
+        <svg aria-hidden="true" viewBox="0 0 48 48"><path d="M7 9.5 40.5 24 9 42Z"/><path d="M7 9.5c8.5 6 23.5 11.5 33.5 14.5"/><circle cx="18" cy="23" r="3"/><circle cx="26" cy="29" r="2.5"/></svg>
+        <span>Pizza Restaurant</span>
+      </a>
+      <div class="footer-contact">
+        <a href="mailto:hello@pizzarestaurant.com">hello@pizzarestaurant.com</a>
+        <a href="tel:+911234567890">+91 12345 67890</a>
+        <small>&copy; 2026 Pizza Restaurant. Made fresh daily.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIds1K1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
